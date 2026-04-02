@@ -43,7 +43,7 @@ export default function LandingPage() {
           <HeroBillboard
             background={{ variant: "plain" }}
             title="Luxury Hair Studio"
-            description="20 χρόνια διεθνούς εμπειρίας συναντούν την πολυτέλεια στη φροντίδα μαλλιών. Αφιερωμένο στο μοναδικό σας στυλ και την κομψότητα."
+            description="20 χρόνια διεθνούς εμπειρίας με personalized style advice και award-winning techniques για να αναδείξουμε την μοναδικότητά σας."
             buttons={[{ text: "Κράτηση", href: "#contact" }, { text: "Υπηρεσίες", href: "#services" }]}
             imageSrc="http://img.b2bpic.net/free-photo/woman-getting-her-hair-cut-beauty-salon_23-2149167400.jpg"
             imageAlt="Constantinos Hair Avenue luxury interior"
