@@ -134,7 +134,7 @@ export default function LandingPage() {
             useInvertedBackground={false}
             background={{ variant: "plain" }}
             title="Επισκεφθείτε το Σαλόνι μας"
-            description="Έτοιμοι για μια μεταμόρφωση; Καλέστε μας τώρα για να κλείσετε το ραντεβού σας."
+            description="Book your transformation today to secure your preferred slot this week."
             imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=4"
             mediaAnimation="slide-up"
             buttonText="Κλείστε ραντεβού"
