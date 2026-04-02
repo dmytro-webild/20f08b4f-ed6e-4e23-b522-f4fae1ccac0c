@@ -162,7 +162,7 @@ export default function LandingPage() {
             "Balayage",
             "Custom Colour",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=1",
           imageAlt: "Professional Colouring",
         },
         {
@@ -172,7 +172,7 @@ export default function LandingPage() {
             "Blowdry",
             "Cuts",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=2",
           imageAlt: "Expert Styling",
         },
         {
@@ -182,7 +182,7 @@ export default function LandingPage() {
             "Special Events",
             "Updos",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=3",
           imageAlt: "Bridal Hair",
         },
       ]}
@@ -209,7 +209,7 @@ export default function LandingPage() {
           name: "Αντώνης Ιωάννου",
           role: "Πελάτης",
           testimonial: "Εξαιρετικό κομμωτήριο! Ο Κωνσταντίνος είναι πραγματικός επαγγελματίας.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg?_wi=1",
         },
         {
           id: "t3",
@@ -230,7 +230,7 @@ export default function LandingPage() {
           name: "Γιώργος Ν.",
           role: "Πελάτης",
           testimonial: "Κορυφαία εξυπηρέτηση, εξαιρετική ατμόσφαιρα και απόλυτος επαγγελματισμός.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg?_wi=2",
         },
       ]}
       title="Εμπειρίες Πελατών"
@@ -273,7 +273,7 @@ export default function LandingPage() {
       }}
       title="Επισκεφθείτε το Σαλόνι μας"
       description="Έτοιμοι για μια μεταμόρφωση; Καλέστε μας τώρα για να κλείσετε το ραντεβού σας."
-      imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=4"
       mediaAnimation="slide-up"
       buttonText="Κλείστε ραντεβού"
     />
