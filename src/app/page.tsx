@@ -87,9 +87,9 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             features={[
-              { id: "f1", title: "Colouring", tags: ["Balayage", "Custom Colour"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg", imageAlt: "Professional Colouring" },
-              { id: "f2", title: "Styling", tags: ["Blowdry", "Cuts"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg", imageAlt: "Expert Styling" },
-              { id: "f3", title: "Bridal", tags: ["Special Events", "Updos"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg", imageAlt: "Bridal Hair" }
+              { id: "f1", title: "Colouring", tags: ["Balayage", "Custom Colour"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=1", imageAlt: "Professional Colouring" },
+              { id: "f2", title: "Styling", tags: ["Blowdry", "Cuts"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=2", imageAlt: "Expert Styling" },
+              { id: "f3", title: "Bridal", tags: ["Special Events", "Updos"], imageSrc: "http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=3", imageAlt: "Bridal Hair" }
             ]}
             title="Premium Υπηρεσίες"
             description="Master techniques από διεθνείς ακαδημίες όπως Toni & Guy, Vidal Sassoon και TiGi."
@@ -103,10 +103,10 @@ export default function LandingPage() {
             useInvertedBackground={false}
             testimonials={[
               { id: "t1", name: "Δημήτρης Π.", role: "Πελάτης", testimonial: "Ο επαγγελματισμός και η ποιότητα εδώ είναι απαράμιλλα. Ο Κωνσταντίνος είναι πραγματικός μάστορας.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-man-home-office_329181-20664.jpg" },
-              { id: "t2", name: "Αντώνης Ιωάννου", role: "Πελάτης", testimonial: "Εξαιρετικό κομμωτήριο! Ο Κωνσταντίνος είναι πραγματικός επαγγελματίας.", imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg" },
+              { id: "t2", name: "Αντώνης Ιωάννου", role: "Πελάτης", testimonial: "Εξαιρετικό κομμωτήριο! Ο Κωνσταντίνος είναι πραγματικός επαγγελματίας.", imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg?_wi=1" },
               { id: "t3", name: "Έρση Σ.", role: "Πελάτης", testimonial: "Αναζήτησα κομμωτήριο στα Τρίκαλα και το επέλεξα βάσει των κριτικών. Εξαιρετική δουλειά!", imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-girl-with-blonde-wavy-hair-modern-luxury-room-young-woman-smiling-wearing-stylish-elegant-black-dress-with-paillettes-sleeves_197531-2859.jpg" },
               { id: "t4", name: "Μαρία Κ.", role: "Πελάτης", testimonial: "Οι καλύτερες θεραπείες κερατίνης που έχω δοκιμάσει ποτέ.", imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-hairdresser-apron-holding-hair-brush-looking-front-amazed-surprised-standing-orange-wall_141793-64914.jpg" },
-              { id: "t5", name: "Γιώργος Ν.", role: "Πελάτης", testimonial: "Κορυφαία εξυπηρέτηση, εξαιρετική ατμόσφαιρα και απόλυτος επαγγελματισμός.", imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg" }
+              { id: "t5", name: "Γιώργος Ν.", role: "Πελάτης", testimonial: "Κορυφαία εξυπηρέτηση, εξαιρετική ατμόσφαιρα και απόλυτος επαγγελματισμός.", imageSrc: "http://img.b2bpic.net/free-photo/young-blonde-girl-smiling-happy-standing-city_839833-24626.jpg?_wi=2" }
             ]}
             title="Εμπειρίες Πελατών"
             description="Τι λένε οι πελάτες μας για την ποιότητα και τον επαγγελματισμό μας."
@@ -135,7 +135,7 @@ export default function LandingPage() {
             background={{ variant: "plain" }}
             title="Επισκεφθείτε το Σαλόνι μας"
             description="Έτοιμοι για μια μεταμόρφωση; Καλέστε μας τώρα για να κλείσετε το ραντεβού σας."
-            imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=4"
             mediaAnimation="slide-up"
             buttonText="Κλείστε ραντεβού"
           />
