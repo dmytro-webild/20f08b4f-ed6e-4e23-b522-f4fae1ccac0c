@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactSplit from '@/components/sections/contact/ContactSplit';
+import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
@@ -129,15 +129,12 @@ export default function LandingPage() {
         </div>
 
         <div id="contact" data-section="contact">
-          <ContactSplit
+          <ContactCTA
             tag="Contact"
-            useInvertedBackground={false}
-            background={{ variant: "plain" }}
             title="Επισκεφθείτε το Σαλόνι μας"
             description="Book your transformation today to secure your preferred slot this week."
-            imageSrc="http://img.b2bpic.net/free-photo/model-career-kit-still-life-top-view_23-2150217977.jpg?_wi=4"
-            mediaAnimation="slide-up"
-            buttonText="Κλείστε ραντεβού"
+            buttons={[{ text: "Κλείστε ραντεβού", href: "tel:2431070768" }]}
+            background={{ variant: "plain" }}
           />
         </div>
 
