@@ -135,6 +135,7 @@ export default function LandingPage() {
             description="Book your transformation today to secure your preferred slot this week."
             buttons={[{ text: "Κλείστε ραντεβού", href: "tel:2431070768" }]}
             background={{ variant: "plain" }}
+            useInvertedBackground={false}
           />
         </div>
 
